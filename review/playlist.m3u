@@ -1,0 +1,57 @@
+#EXTM3U
+#
+# Test playlist for the App Store review. It is hosted on our own site and is never
+# part of the app. Fictional channel names; every stream is an openly licensed or
+# officially published test stream (Apple HLS examples, Mux test streams, Blender
+# Foundation open movies, CC BY). Posters: Wikimedia Commons.
+#
+#EXTINF:-1 tvg-id="testkanaal1.nl" tvg-name="NL: Testkanaal Een" group-title="NL | Algemeen",NL: Testkanaal Een
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="testkanaal2.nl" tvg-name="NL: Testkanaal Twee" group-title="NL | Algemeen",NL: Testkanaal Twee
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="bipbopnieuws.nl" tvg-name="NL: Bipbop Nieuws HD" group-title="NL | Nieuws",NL: Bipbop Nieuws HD
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="testchannel1.uk" tvg-name="UK: Test Channel One" group-title="UK: General",UK: Test Channel One
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 tvg-id="testchannel2.uk" tvg-name="UK: Test Channel Two" group-title="UK: General",UK: Test Channel Two
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="bunny247.en" tvg-name="|EN| Bunny Movies 24/7" group-title="|EN| Movies 24/7",|EN| Bunny Movies 24/7
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="steelcinema.en" tvg-name="|EN| Steel Cinema" group-title="|EN| Movies 24/7",|EN| Steel Cinema
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="testsender1.de" tvg-name="DE: Testsender Eins" group-title="DE | Allgemein",DE: Testsender Eins
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="chainetest.fr" tvg-name="FR: Chaîne Test" group-title="FR: Général",FR: Chaîne Test
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Kids Cartoons Test" group-title="Kids",Kids Cartoons Test
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AR: قناة الاختبار" group-title="AR | عام",AR: قناة الاختبار
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 tvg-id="testkanaal1.nl" tvg-name="NL: Testkanaal Een (backup)" group-title="NL | Algemeen",NL: Testkanaal Een (backup)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+# ---- Films (VOD) ----
+#EXTINF:-1 tvg-name="Big Buck Bunny" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="EN | Movies",Big Buck Bunny
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-name="Tears of Steel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="EN | Movies",Tears of Steel
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-name="Elephants Dream" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/ElephantsDreamPoster.jpg" group-title="NL | Films",Elephants Dream
+https://download.blender.org/ED/elephantsdream-480-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Sintel (trailer)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="NL | Films",Sintel (trailer)
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
+#EXTINF:-1 tvg-name="Tears of Steel 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="4K | Open Movies",Tears of Steel 4K
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+# ---- Series (M3U style: "Name SxxExx") ----
+#EXTINF:-1 tvg-name="Blender Open Movies S01 E01" group-title="EN | Series",Blender Open Movies S01 E01
+https://download.blender.org/ED/elephantsdream-480-h264-st-aac.mov
+#EXTINF:-1 tvg-name="Blender Open Movies S01 E02" group-title="EN | Series",Blender Open Movies S01 E02
+https://download.blender.org/peach/trailer/trailer_480p.mov
+#EXTINF:-1 tvg-name="Blender Open Movies S01 E03" group-title="EN | Series",Blender Open Movies S01 E03
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
+#EXTINF:-1 tvg-name="Blender Open Movies S02 E01" group-title="EN | Series",Blender Open Movies S02 E01
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-name="Bipbop Testshow S01 E01" group-title="NL | Series",Bipbop Testshow S01 E01
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-name="Bipbop Testshow S01 E02" group-title="NL | Series",Bipbop Testshow S01 E02
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-name="Bipbop Testshow S01 E03" group-title="NL | Series",Bipbop Testshow S01 E03
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
